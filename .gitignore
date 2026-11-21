@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+test-results.xml
+
+# Secrets - NEVER commit these (NFR-003)
+.env
+client_secret*.json
+token*.json
+*credentials*.json
+
+# Obsidian per-user workspace state
+brain/.obsidian/workspace*
+brain/.obsidian/cache
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

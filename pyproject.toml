@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ytmcp"
+version = "0.1.0"
+description = "YouTube Video Intelligence MCP server (SE Lab project)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.9,<2",
+]
+
+[project.optional-dependencies]
+# Only needed for the real YouTube API; CI installs them too so the live provider is linted/tested with fakes.
+live = [
+    "google-api-python-client>=2.100",
+    "google-auth-oauthlib>=1.2",
+    "keyring>=24",
+]
+dev = [
+    "pytest>=8",
+    "ruff>=0.5",
+]
+
+[project.scripts]
+ytmcp = "ytmcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ytmcp = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-m 'not live'"
+markers = [
+    "live: calls the real YouTube API (run only by the scheduled live workflow)",
+    "perf: performance check for NFR-001",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["B905"]  # zip(strict=...) adds noise; lengths are equal by construction

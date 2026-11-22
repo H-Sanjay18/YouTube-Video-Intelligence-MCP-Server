@@ -1,0 +1,7 @@
+# Brain log
+
+Every run of a brain skill (brain-ingest, brain-refine, brain-query) appends one row with the
+**actual** outcome, including failures (SK-001).
+
+| Date | Skill | Author | Target | Outcome |
+|------|-------|--------|--------|---------|

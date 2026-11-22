@@ -8,4 +8,6 @@
 
 ## Inbox (unsorted)
 
+- [[para-second-brain-method]] – How we organize and maintain the second brain (BT2024001)
+
 ## Reviews and meetings

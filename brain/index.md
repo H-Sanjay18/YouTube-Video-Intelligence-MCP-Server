@@ -1,7 +1,7 @@
 # Brain index
 
 ## Projects (active, with deadlines)
-
+- [[ai-session-2026-11-21-codebase-generation]] – AI session that produced the work split and reference codebase (BT2024209)
 ## Areas (ongoing responsibilities)
 
 ## Resources (reference)

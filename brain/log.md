@@ -5,5 +5,3 @@ Every run of a brain skill (brain-ingest, brain-refine, brain-query) appends one
 
 | Date | Skill | Author | Target | Outcome |
 |------|-------|--------|--------|---------|
-| 2026-11-22 | brain-ingest | BT2024001 | [[para-second-brain-method]] | success |
-| 2026-11-22 | brain-ingest | BT2024001 | [[youtube-oauth-testing-mode]] | success |

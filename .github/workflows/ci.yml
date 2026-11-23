@@ -31,3 +31,17 @@ jobs:
         env:
           YTMCP_PROVIDER: fixture
         run: pytest -q --junitxml=test-results.xml
+  
+  secret-scan:
+    name: Secret scan (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install gitleaks
+        run: |
+          curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.18.4/gitleaks_8.18.4_linux_x64.tar.gz \
+            | tar -xz gitleaks
+      - name: Scan full git history
+        run: ./gitleaks detect --source . --redact --verbose

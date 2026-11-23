@@ -8,9 +8,9 @@ attendees: [BT2024192, BT2024072, BT2024001, BT2024209]
 # Meeting: project kickoff
 
 ## Decisions
-- Split the work into four near-equal parts by layer: P1 (BT2024192) foundation, provider port, quota, CI and releases; P2 (BT2024072) input parsing, similarity FR-001/002, design docs and CI validators; P3 (BT2024001) recommendations FR-003, analytics FR-004, OAuth, live API and the brain vault; P4 (BT2024209) playlists FR-005/006/007, the MCP server and end-to-end tests.
+- Split the work into four near-equal parts by layer: BT2024192 foundation, provider port, quota, CI and releases; BT2024072 input parsing, similarity FR-001/002, design docs and CI validators; BT2024001 recommendations FR-003, analytics FR-004, OAuth, live API and the brain vault; BT2024209 playlists FR-005/006/007, the MCP server and end-to-end tests.
 - Everyone works against the offline fixture provider, so nobody waits for a Google login or another member's feature.
-- Every change goes through a PR with one non-author review. Review pairs: P1→P3, P2→P4, P3→P1, P4→P2. Merge with "Create a merge commit" so each member's commits stay visible.
+- Every change goes through a PR with one non-author review. Review pairs: BT2024192→BT2024001, BT2024072→BT2024209, BT2024001→BT2024192, BT2024209→BT2024072. Merge with "Create a merge commit" so each member's commits stay visible.
 - Follow the 9-day commit order (22–30 Nov) with release tags v0.1.0 (Stage 2), v0.2.0 (Stage 3) and v1.0.0 (Stage 4).
 - Track progress in the shared Google Doc: orange = in progress, green = merged.
 

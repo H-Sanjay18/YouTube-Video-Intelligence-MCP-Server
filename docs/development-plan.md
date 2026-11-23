@@ -8,7 +8,7 @@ Schedule: 9 days, Day 1 = Sun 22 Nov 2026 → Day 9 = Mon 30 Nov 2026.
 The architecture (MCP adapter → services → provider port) lets each person own a vertical slice.
 The fixture provider means nobody needs another person's feature or a Google login to work.
 
-| | P1 · BT2024192 | P2 · BT2024072 | P3 · BT2024001 | P4 · BT2024209 |
+| | BT2024192 | BT2024072 | BT2024001 | BT2024209 |
 |---|---|---|---|---|
 | **Theme** | Foundation, provider port, quota, DevOps/release | Input parsing, similarity engine, design docs, CI validators | Account features, OAuth, live API, brain keeper | Playlist curation, MCP server, end-to-end tests |
 | **Requirements** | FR-008, NFR-007/009/010/011/012, TQ-005/006 | FR-001, FR-002, NFR-001, NFR-005, SE-2, SE-5, SK-006 | FR-003, FR-004, NFR-003/004/008, DATA-001/002/003, TQ-008 | FR-005/006/007, FR-009, NFR-002, NFR-006, NFR-013, TQ-003, TQ-009 |
@@ -34,11 +34,11 @@ The fixture provider means nobody needs another person's feature or a Google log
 
 | Day | Must merge early | Needed by |
 |-----|------------------|-----------|
-| 2 | P1 `errors.py` | P2 validation, P3 auth |
-| 3 | P1 models → quota/port → fixture provider | everyone's services |
-| 4 | P1 `tooling.py` | P4 server |
-| 4 | P4 `server.py` | P1 local-check; P2/P3/P4 tool registration later |
-| 2 (end) | all research notes | P2's brain validator (Day 3) checks links |
+| 2 | BT2024192 `errors.py` | BT2024072 validation, BT2024001 auth |
+| 3 | BT2024192 models → quota/port → fixture provider | everyone's services |
+| 4 | BT2024192 `tooling.py` | BT2024209 server |
+| 4 | BT2024209 `server.py` | BT2024192 local-check; BT2024072/BT2024001/BT2024209 tool registration later |
+| 2 (end) | all research notes | BT2024072's brain validator (Day 3) checks links |
 
 ## 4. Risks
 

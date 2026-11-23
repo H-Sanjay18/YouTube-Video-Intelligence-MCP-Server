@@ -13,6 +13,7 @@
 - [[agent-skills-format]] – Agent Skills (SKILL.md) format and conventions (BT2024072)
 - [[tf-idf-cosine-similarity]] – TF-IDF weighting and cosine similarity for ranking (BT2024072)
 - [[human-confirmation-pattern]] – why playlist creation needs a digest-bound one-time code (BT2024209)
+- [[mcp-protocol-basics]] – MCP servers, tools, resources, and stdio transport basics (BT2024192)
 
 ## Reviews and meetings
 - [[meeting-2026-11-22-kickoff]] – kickoff: work split, review rotation, schedule (BT2024209)

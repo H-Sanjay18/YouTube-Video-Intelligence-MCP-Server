@@ -2,7 +2,10 @@
 
 ## Projects (active, with deadlines)
 - [[ai-session-2026-11-21-codebase-generation]] – AI session that produced the work split and reference codebase (BT2024209)
+- [[youtube-mcp-project]] – project hub: goals, stages, owners, links to everything else.
+
 ## Areas (ongoing responsibilities)
+- [[team-workflow]] – branching, PRs, reviews, commit conventions.
 
 ## Resources (reference)
 
@@ -13,6 +16,9 @@
 - [[agent-skills-format]] – Agent Skills (SKILL.md) format and conventions (BT2024072)
 - [[tf-idf-cosine-similarity]] – TF-IDF weighting and cosine similarity for ranking (BT2024072)
 - [[human-confirmation-pattern]] – why playlist creation needs a digest-bound one-time code (BT2024209)
+- [[mcp-protocol-basics]] – MCP servers, tools, resources, and stdio transport basics (BT2024192)
+- [[provider-port-pattern]] – Decoupling YouTube API access behind a provider interface for offline testing (BT2024192)
+- [[youtube-quota-costs]] – YouTube Data API v3 endpoint unit costs and daily quota budget (BT2024192)
 
 ## Reviews and meetings
 - [[meeting-2026-11-22-kickoff]] – kickoff: work split, review rotation, schedule (BT2024209)

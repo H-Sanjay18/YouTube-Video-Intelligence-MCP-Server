@@ -2,7 +2,10 @@
 
 ## Projects (active, with deadlines)
 - [[ai-session-2026-11-21-codebase-generation]] – AI session that produced the work split and reference codebase (BT2024209)
+- [[youtube-mcp-project]] – project hub: goals, stages, owners, links to everything else.
+
 ## Areas (ongoing responsibilities)
+- [[team-workflow]] – branching, PRs, reviews, commit conventions.
 
 ## Resources (reference)
 

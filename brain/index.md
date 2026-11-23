@@ -6,6 +6,7 @@
 
 ## Areas (ongoing responsibilities)
 - [[team-workflow]] – branching, PRs, reviews, commit conventions.
+- [[security-and-privacy]] – Security and privacy checks for account data and playlist writes (BT2024001)
 
 ## Resources (reference)
 
@@ -20,6 +21,7 @@
 - [[provider-port-pattern]] – Decoupling YouTube API access behind a provider interface for offline testing (BT2024192)
 - [[youtube-quota-costs]] – YouTube Data API v3 endpoint unit costs and daily quota budget (BT2024192)
 - [[youtube-search-no-related-endpoint]] – YouTube search behaviour and the deprecated related-videos endpoint (BT2024072)
+- [[youtube-user-signals]] – Which account signals have event dates for analytics (BT2024001)
 
 ## Reviews and meetings
 - [[meeting-2026-11-22-kickoff]] – kickoff: work split, review rotation, schedule (BT2024209)

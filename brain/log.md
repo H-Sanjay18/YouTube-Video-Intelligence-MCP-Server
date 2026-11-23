@@ -10,3 +10,8 @@ Every run of a brain skill (brain-ingest, brain-refine, brain-query) appends one
 | 2026-11-22 | brain-ingest | BT2024072 | [[agent-skills-format]] | success |
 | 2026-11-22 | brain-ingest | BT2024072 | [[tf-idf-cosine-similarity]] | success |
 | 2026-11-22 | brain-ingest | BT2024209 | [[human-confirmation-pattern]] | success |
+| 2026-11-23 | brain-ingest | BT2024192 | brain/inbox/mcp-protocol-basics.md | Created distilled note on MCP protocol basics |
+| 2026-11-23 | brain-ingest | BT2024192 | brain/inbox/provider-port-pattern.md | Created distilled note on provider port pattern |
+| 2026-11-23 | brain-ingest | BT2024192 | brain/inbox/youtube-quota-costs.md | Created distilled note on YouTube quota costs |
+| 2026-11-23 | brain-ingest | BT2024072 | [[youtube-search-no-related-endpoint]] | success |
+| 2026-11-23 | brain-ingest | BT2024001 | [[youtube-user-signals]] | Note added and indexed. Vault validation reported 7 unresolved links in existing notes. |

@@ -6,6 +6,7 @@
 
 ## Areas (ongoing responsibilities)
 - [[team-workflow]] – branching, PRs, reviews, commit conventions.
+- [[security-and-privacy]] – Security and privacy checks for account data and playlist writes (BT2024001)
 
 ## Resources (reference)
 

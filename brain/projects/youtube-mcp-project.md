@@ -15,10 +15,10 @@ confirmation** – using only objective metadata from the official YouTube Data 
 
 | Roll no | Part | Code | Skills | ADRs |
 |---------|------|------|--------|------|
-| BT2024192 | P1 Foundation, provider port, quota, CI/release | `config`, `text`, `errors`, `models`, `quota`, `tooling`, `providers/base+fixture`, fixture data | local-check | 0001, 0004 |
-| BT2024072 | P2 Input parsing, similarity (FR-001/002), design docs, CI validators | `durations`, `validation`, `services/similarity`, `tools/similarity_tools`, `scripts/check_*` | brain-ingest | 0002, 0005 |
-| BT2024001 | P3 Account data (FR-003/004), OAuth, live API, brain keeper | `services/recommend`, `services/analytics`, `tools/account_tools`, `auth`, `providers/youtube_api` | brain-refine | 0006 |
-| BT2024209 | P4 Playlists (FR-005/006/007), MCP server, end-to-end tests | `services/playlist_rules`, `services/playlist`, `tools/playlist_tools`, `server`, system test harness | video-to-playlist, brain-query | 0003 |
+| BT2024192 | Foundation, provider port, quota, CI/release | `config`, `text`, `errors`, `models`, `quota`, `tooling`, `providers/base+fixture`, fixture data | local-check | 0001, 0004 |
+| BT2024072 | Input parsing, similarity (FR-001/002), design docs, CI validators | `durations`, `validation`, `services/similarity`, `tools/similarity_tools`, `scripts/check_*` | brain-ingest | 0002, 0005 |
+| BT2024001 | Account data (FR-003/004), OAuth, live API, brain keeper | `services/recommend`, `services/analytics`, `tools/account_tools`, `auth`, `providers/youtube_api` | brain-refine | 0006 |
+| BT2024209 | Playlists (FR-005/006/007), MCP server, end-to-end tests | `services/playlist_rules`, `services/playlist`, `tools/playlist_tools`, `server`, system test harness | video-to-playlist, brain-query | 0003 |
 
 ## Stages
 

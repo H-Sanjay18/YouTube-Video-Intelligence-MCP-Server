@@ -7,6 +7,7 @@
 ## Areas (ongoing responsibilities)
 - [[team-workflow]] – branching, PRs, reviews, commit conventions.
 - [[security-and-privacy]] – Security and privacy checks for account data and playlist writes (BT2024001)
+- [[testing-strategy]] – test levels, fixtures vs live API, and CI (BT2024209)
 
 ## Resources (reference)
 
@@ -22,6 +23,8 @@
 - [[youtube-quota-costs]] – YouTube Data API v3 endpoint unit costs and daily quota budget (BT2024192)
 - [[youtube-search-no-related-endpoint]] – YouTube search behaviour and the deprecated related-videos endpoint (BT2024072)
 - [[youtube-user-signals]] – Which account signals have event dates for analytics (BT2024001)
+- [[greedy-playlist-filling]] – filling a playlist under a time budget (BT2024209)
+- [[prompt-injection-tool-results]] – why video metadata is never treated as instructions (BT2024209)
 
 ## Reviews and meetings
 - [[meeting-2026-11-22-kickoff]] – kickoff: work split, review rotation, schedule (BT2024209)

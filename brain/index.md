@@ -11,8 +11,6 @@
 
 ## Resources (reference)
 
-## Inbox (unsorted)
-
 - [[para-second-brain-method]] – How we organize and maintain the second brain (BT2024001)
 - [[youtube-oauth-testing-mode]] – OAuth scopes and Testing mode for YouTube (BT2024001)
 - [[agent-skills-format]] – Agent Skills (SKILL.md) format and conventions (BT2024072)
@@ -25,6 +23,8 @@
 - [[youtube-user-signals]] – Which account signals have event dates for analytics (BT2024001)
 - [[greedy-playlist-filling]] – filling a playlist under a time budget (BT2024209)
 - [[prompt-injection-tool-results]] – why video metadata is never treated as instructions (BT2024209)
+
+## Inbox (unsorted)
 
 ## Reviews and meetings
 - [[meeting-2026-11-22-kickoff]] – kickoff: work split, review rotation, schedule (BT2024209)

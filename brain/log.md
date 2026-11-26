@@ -17,4 +17,4 @@ Every run of a brain skill (brain-ingest, brain-refine, brain-query) appends one
 | 2026-11-23 | brain-ingest | BT2024001 | [[youtube-user-signals]] | Note added and indexed. Vault validation reported 7 unresolved links in existing notes. |
 | 2026-11-25 | brain-ingest | BT2024209 | [[greedy-playlist-filling]] | success |
 | 2026-11-25 | brain-ingest | BT2024209 | [[prompt-injection-tool-results]] | success |
-
+| 2026-11-26 | brain-refine | BT2024001 | Moved 12 reference notes to resources, merged 0 duplicates, fixed 0 links | success |

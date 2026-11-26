@@ -45,3 +45,16 @@ jobs:
             | tar -xz gitleaks
       - name: Scan full git history
         run: ./gitleaks detect --source . --redact --verbose
+
+  skills-and-brain:
+    name: Validate skills and brain
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate every SKILL.md (frontmatter, naming, sections, citations)
+        run: python scripts/check_skills.py
+      - name: Validate brain notes (schema, PARA folders, broken links)
+        run: python scripts/check_brain.py

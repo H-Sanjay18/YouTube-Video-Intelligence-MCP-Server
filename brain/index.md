@@ -28,3 +28,4 @@
 
 ## Reviews and meetings
 - [[meeting-2026-11-22-kickoff]] – kickoff: work split, review rotation, schedule (BT2024209)
+- [[stage-1-review]] – Stage 1 wrap-up review covering repo setup, foundation utilities, ADRs, and research notes (BT2024192)

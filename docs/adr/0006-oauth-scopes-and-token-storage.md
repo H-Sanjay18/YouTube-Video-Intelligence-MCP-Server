@@ -1,7 +1,7 @@
 # ADR-0006: Minimum OAuth scopes, keyring token storage, explicit re-authorisation
 
-- **Status:** Proposed
-- **Date:** 2026-11-23
+- **Status:** Accepted
+- **Date:** 2026-11-26
 - **Author:** BT2024001 · **Planned reviewer:** BT2024192
 - **Requirements:** NFR-003, NFR-004, NFR-009, FR-003, FR-004, TQ-004, TQ-009 (resolves TBD-03 scopes)
 - **Brain notes:** [[youtube-oauth-testing-mode]], [[youtube-user-signals]]

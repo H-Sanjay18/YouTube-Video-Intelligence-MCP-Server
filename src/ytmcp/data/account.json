@@ -1,0 +1,41 @@
+{
+  "_comment": "Synthetic account signals for offline tests. Not a real user (NFR-007).",
+  "account_id": "UCFixtureLearner00000000",
+  "has_channel": true,
+  "liked_video_ids": [
+    "pyAcadem002",
+    "pyFastLn002",
+    "mlSimple001",
+    "mlSimple002",
+    "mathMaya001",
+    "dsaCodes005",
+    "cookQuik001",
+    "gameplay002"
+  ],
+  "subscriptions": [
+    {"channel_id": "UCPythonAcademy000000000", "subscribed_at": "2025-09-14T08:30:00Z"},
+    {"channel_id": "UCMLMadeSimple0000000000", "subscribed_at": "2026-02-03T19:05:00Z"},
+    {"channel_id": "UCCodeStructures00000000", "subscribed_at": "2026-06-20T12:00:00Z"},
+    {"channel_id": "UCKitchenQuick0000000000", "subscribed_at": "2025-12-01T17:45:00Z"}
+  ],
+  "playlists": [
+    {
+      "id": "PLFixturePythonPractice",
+      "title": "Python practice",
+      "items": [
+        {"video_id": "pyAcadem001", "added_at": "2026-01-10T10:00:00Z"},
+        {"video_id": "pyAcadem003", "added_at": "2026-01-12T10:00:00Z"},
+        {"video_id": "dsaCodes002", "added_at": "2026-03-05T10:00:00Z"}
+      ]
+    },
+    {
+      "id": "PLFixtureMLWeekend",
+      "title": "ML weekend",
+      "items": [
+        {"video_id": "mlSimple003", "added_at": "2026-04-18T10:00:00Z"},
+        {"video_id": "mathMaya004", "added_at": "2026-05-02T10:00:00Z"},
+        {"video_id": "mlSimple004", "added_at": "2026-07-21T10:00:00Z"}
+      ]
+    }
+  ]
+}

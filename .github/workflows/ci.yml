@@ -55,6 +55,6 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate every SKILL.md (frontmatter, naming, sections, citations)
-        run: python scripts/check_skills.py
+        run: python scripts/check_skills.py --strict
       - name: Validate brain notes (schema, PARA folders, broken links)
         run: python scripts/check_brain.py

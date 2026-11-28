@@ -21,3 +21,4 @@ Every run of a brain skill (brain-ingest, brain-refine, brain-query) appends one
 | 2026-11-29 | brain-ingest | BT2024072 | https://nonexistent.invalid/youtube-ranking-notes | failed: source unavailable |
 | 2026-11-29 | brain-ingest | BT2024072 | [[sklearn-tfidf-smooth-idf-l2]] | success |
 | 2026-11-29 | brain-refine | BT2024001 | Filed [[sklearn-tfidf-smooth-idf-l2]] in Resources; duplicate handling tested separately | success |
+| 2026-11-29 | brain-query | BT2024209 | Walk FR-006 from note to test | answered: note → ADR-0003 → playlist.py → security and system tests → skill; issue number missing in traceability |

@@ -20,4 +20,4 @@ attendees: [BT2024192, BT2024072, BT2024001, BT2024209]
 | BT2024192 | GitHub setup, project skeleton, CI, README, AGENTS.md, development plan | |
 | BT2024072 | Add the SRS, brain-ingest skill, first two research notes | |
 | BT2024001 | Set up the brain vault and templates, first two research notes | |
-| BT2024209 | AI-session note, kickoff notes, human confirmation research note | |
+| BT2024209 | Kickoff notes, human confirmation research note | |

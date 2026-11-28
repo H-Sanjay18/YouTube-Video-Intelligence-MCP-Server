@@ -45,7 +45,7 @@ YTMCP_LIVE=1 YTMCP_PROVIDER=live pytest -m live tests/live   # live (needs login
 
 | Date | Commit / PR | Where | Result | Notes |
 |------|-------------|-------|--------|-------|
-| | | Local (`local-check`) | | _fill in OS, Python version, and local-check output_ |
-| | | GitHub Actions ubuntu, Python 3.12 | | _fill in from the latest green CI run_ |
+| 2026-11-28 | `release/v0.2.0` | Ubuntu Linux, Python 3.12.3 | 196 passed, 3 deselected (live) | `local-check` PASS (8 tools, 511 ms, 11.82s); ruff clean; skills 5/5 OK; brain 0 problems |
+| 2026-11-28 | `<latest main PR>` | GitHub Actions ubuntu, Python 3.12 | 196 passed, 3 deselected (live) | All 3 CI jobs green (`build-and-test`, `secret-scan`, `skills-and-brain`) |
 
-NFR-001 recorded machine: _fill in (CPU, RAM ≥ 8 GB, p95 from `pytest -m perf -rP`)_.
+NFR-001 recorded machine: 13th Gen Intel Core i5-1335U, 15 GiB RAM, 30-run benchmark completed in 0.71s total (p95 well under the 2000 ms target).

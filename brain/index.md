@@ -25,6 +25,7 @@
 - [[prompt-injection-tool-results]] – why video metadata is never treated as instructions (BT2024209)
 
 ## Inbox (unsorted)
+- [[sklearn-tfidf-smooth-idf-l2]] – scikit-learn smooth IDF and L2 normalization for TF-IDF ranking (BT2024072)
 
 ## Reviews and meetings
 - [[meeting-2026-11-22-kickoff]] – kickoff: responsibilities, review rotation, schedule (BT2024209)

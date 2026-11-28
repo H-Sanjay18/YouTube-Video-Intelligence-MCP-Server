@@ -7,8 +7,8 @@ Run every skill before each stage submission. Record expected vs **actual** outc
 |-------|----------|----------|--------|------|--------|-------|
 | local-check | clean clone, fresh venv | build/tests/server/fetch all PASS, exit 0 | | | BT2024192 | |
 | local-check | break an import on purpose | build FAIL, stop with error shown | | | BT2024192 | |
-| brain-ingest | ingest the quota-cost docs page | new inbox note, wikilink, log row, check passes | | | BT2024072 | |
-| brain-ingest | source URL unreachable | nothing written, log row `failed` | | | BT2024072 | |
+| brain-ingest | ingest scikit-learn TF-IDF docs (`feature_extraction.html#tfidf-term-weighting`) | new inbox note, wikilink, log row, check passes | Created `brain/inbox/sklearn-tfidf-smooth-idf-l2.md` with wikilink to [[tf-idf-cosine-similarity]], updated `brain/index.md` and `brain/log.md`, `check_brain.py` passed (26 notes, 0 problems) | 2026-11-29 | BT2024072 | Yes |
+| brain-ingest | source URL unreachable | nothing written, log row `failed` | Tested `https://nonexistent.invalid/youtube-ranking-notes`; no note or index entry created, logged `failed: source unavailable` in `brain/log.md`, `check_brain.py` passed (0 problems) | 2026-11-29 | BT2024072 | Yes |
 | brain-refine | 3+ notes in inbox incl. a duplicate | notes moved to PARA, duplicate merged + archived, 0 broken links | | | BT2024001 | |
 | brain-query | "Why does confirm need a digest?" | answer cites [[human-confirmation-pattern]] + ADR-0003, lists unknowns | Answered from the confirmation note and ADR-0003: digest binds approval to the exact preview; unknowns: none | 2026-11-28 | BT2024209 | Yes |
 | brain-query | question the brain cannot answer | says so, lists unknowns, no invention | Asked for last week's real quota usage; said the brain does not record it, cited the quota note, no numbers invented | 2026-11-28 | BT2024209 | Yes |

@@ -18,3 +18,5 @@ Every run of a brain skill (brain-ingest, brain-refine, brain-query) appends one
 | 2026-11-25 | brain-ingest | BT2024209 | [[greedy-playlist-filling]] | success |
 | 2026-11-25 | brain-ingest | BT2024209 | [[prompt-injection-tool-results]] | success |
 | 2026-11-26 | brain-refine | BT2024001 | Moved 12 reference notes to resources, merged 0 duplicates, fixed 0 links | success |
+| 2026-11-29 | brain-ingest | BT2024072 | https://nonexistent.invalid/youtube-ranking-notes | failed: source unavailable |
+| 2026-11-29 | brain-ingest | BT2024072 | [[sklearn-tfidf-smooth-idf-l2]] | success |

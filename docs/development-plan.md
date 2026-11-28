@@ -18,7 +18,7 @@ The fixture provider means nobody needs another person's feature or a Google log
 | **Skills** | local-check | brain-ingest | brain-refine | video-to-playlist, brain-query |
 | **ADRs** | 0001, 0004 | 0002, 0005 | 0006 | 0003 |
 | **Docs** | README, AGENTS.md, this plan, branching, error catalogue, test plan, CHANGELOG + tags | SRS, architecture (UML), traceability matrix | user guide, defect log, `.env.example` | tool reference, skill evaluations |
-| **Brain** | 3 research notes, project hub, team workflow, stage-1 review | 3 research notes, stage-2 review | vault setup + schema, 3 research notes, security area, stage-3 review | 3 research notes, AI-session note, kickoff meeting, testing area, stage-4 review |
+| **Brain** | 3 research notes, project hub, team workflow, stage-1 review | 3 research notes, stage-2 review | vault setup + schema, 3 research notes, security area, stage-3 review | 3 research notes, kickoff meeting, testing area, stage-4 review |
 
 ## 2. Milestones
 
@@ -30,9 +30,9 @@ The fixture provider means nobody needs another person's feature or a Google log
 | 8 | 29 Nov | 3 wrap-up | Skill evaluations, defect log, AI-session notes, stage-3 review |
 | 9 | 30 Nov | 4 Review | Demo rehearsal, traceability complete, stage-4 review → **tag v1.0.0** |
 
-## 3. Critical dependencies (merge these first on their day)
+## 3. Technical dependencies
 
-| Day | Must merge early | Needed by |
+| Day | Dependency | Needed by |
 |-----|------------------|-----------|
 | 2 | BT2024192 `errors.py` | BT2024072 validation, BT2024001 auth |
 | 3 | BT2024192 models → quota/port → fixture provider | everyone's services |

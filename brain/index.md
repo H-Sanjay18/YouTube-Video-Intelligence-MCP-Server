@@ -1,7 +1,7 @@
 # Brain index
 
 ## Projects (active, with deadlines)
-- [[ai-session-2026-11-21-codebase-generation]] – AI session that produced the work split and reference codebase (BT2024209)
+- [[implementation-notes]] – fixture data and test corrections (BT2024209)
 - [[youtube-mcp-project]] – project hub: goals, stages, owners, links to everything else.
 
 ## Areas (ongoing responsibilities)
@@ -27,6 +27,6 @@
 ## Inbox (unsorted)
 
 ## Reviews and meetings
-- [[meeting-2026-11-22-kickoff]] – kickoff: work split, review rotation, schedule (BT2024209)
+- [[meeting-2026-11-22-kickoff]] – kickoff: responsibilities, review rotation, schedule (BT2024209)
 - [[stage-1-review]] – Stage 1 wrap-up review covering repo setup, foundation utilities, ADRs, and research notes (BT2024192)
 - [[stage-2-review]] – Stage 2 design and foundation retrospective (BT2024072)

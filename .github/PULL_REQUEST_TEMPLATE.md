@@ -15,11 +15,6 @@ Closes #
 - [ ] `ruff check src tests scripts` passes
 - [ ] `python scripts/check_skills.py` and `python scripts/check_brain.py` pass (if skills/brain changed)
 
-## AI assistance
-
-<!-- Tool used (Claude Code / Copilot / ChatGPT / none). What did it generate? How did you verify it?
-     Significant sessions get a brain/ai-session note. -->
-
 ## Checklist
 
 - [ ] I can explain every line in this PR (viva rule)

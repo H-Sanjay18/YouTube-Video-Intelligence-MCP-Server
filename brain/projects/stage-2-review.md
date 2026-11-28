@@ -16,13 +16,13 @@ stage: 2
 
 ## What did not
 
-- Splitting the remaining work into 41 small PRs created heavy merge-queue friction on shared files (`brain/index.md`, `brain/log.md`, `.github/workflows/ci.yml`).
+- Concurrent edits caused merge conflicts in shared files (`brain/index.md`, `brain/log.md`, `.github/workflows/ci.yml`).
 - Local Windows/Linux clock drift caused a few commits to show timestamps several hours behind GitHub's merge timestamps.
 
 ## What to change
 
-- Follow the compressed 5-round, 15-PR plan for the remaining commits while keeping individual atomic commits and mandatory peer review on every PR.
-- Merge the three `server.py` tool registration PRs strictly in order (PR 6 → PR 7 → PR 8) and pull `main` before opening each PR to avoid registration conflicts.
+- Keep changes focused and obtain peer review on each PR.
+- Update feature branches from `main` and check all tool registrations after resolving conflicts in `server.py`.
 
 ## Evidence
 

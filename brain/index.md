@@ -5,6 +5,7 @@
 - [[implementation-notes]] – fixture data and test corrections (BT2024209)
 - [[youtube-mcp-project]] – project hub: goals, stages, owners, links to everything else.
 - [[ai-session-2026-11-29-playlist]] – AI session for the playlist service, MCP server and skill evaluations (BT2024209)
+- [[stage-4-review]] – Stage 4 review: what worked and what to change (BT2024209)
 
 ## Areas (ongoing responsibilities)
 - [[team-workflow]] – branching, PRs, reviews, commit conventions.

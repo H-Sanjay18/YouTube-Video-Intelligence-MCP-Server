@@ -33,3 +33,4 @@
 - [[meeting-2026-11-22-kickoff]] – kickoff: responsibilities, review rotation, schedule (BT2024209)
 - [[stage-1-review]] – Stage 1 wrap-up review covering repo setup, foundation utilities, ADRs, and research notes (BT2024192)
 - [[stage-2-review]] – Stage 2 design and foundation retrospective (BT2024072)
+- [[stage-3-review]] – account testing and vault validation.

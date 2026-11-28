@@ -5,6 +5,19 @@ versions follow [SemVer](https://semver.org). Each release has a matching git ta
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-11-28 (Stage 3: Testing and CI)
+
+### Added
+- Similar videos and channels (FR-001, FR-002) with performance test (NFR-001).
+- Recommendations (FR-003) and engagement analysis (FR-004).
+- Playlist proposal, digest-bound confirmation and private creation with partial-failure handling (FR-005..007).
+- Live provider with OAuth/keyring, 24 h cache, retry policy; scheduled live workflow (TQ-008).
+- System tests for FR-001..FR-005 over a real MCP stdio client; security tests (TQ-009).
+- `video-to-playlist` skill and skill evaluation records.
+
+### Changed
+- CI skill check is now `--strict` (all five SRS skills required).
+
 ## [0.1.0] - 2026-11-27 (Stage 2: Design)
 
 ### Added

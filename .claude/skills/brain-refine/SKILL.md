@@ -25,7 +25,7 @@ Requirement: **SK-002**. Owner: BT2024001.
    still work as long as the **file name does not change**.
 3. Find duplicates: notes with the same topic or near-identical titles
    (`grep -ril "<keyword>" brain/`). Merge the content into the better note, keep every source,
-   and replace the duplicate's body with a one-line pointer `Merged into [[kept-note]]` and move it to
+   and preserve the duplicate’s frontmatter and required section headings, add a pointer `Merged into [[kept-note]]` and move it to
    `archive/` (never silently delete knowledge).
 4. Run `python scripts/check_brain.py`; fix every broken link by pointing it at the correct note.
 5. Update `brain/index.md` so every moved note is listed under its new section.

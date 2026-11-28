@@ -1,34 +1,34 @@
 requirement,summary,owner,issue,pr,code,verification,skill,brain_note,adr
-FR-001,Similar videos ranked with score and explanation,BT2024072,,,,,,,
-FR-002,Similar channels ranked with score and explanation,BT2024072,,,,,,,
-FR-003,Recommendations from likes/subscriptions/playlists with contributing signals,BT2024001,,,,,,,
-FR-004,Engagement analysis with denominators and period comparison,BT2024001,,,,,,,
-FR-005,Playlist proposal satisfying budget/length/language/topic,BT2024209,,,,,,,
-FR-006,Private playlist only after digest-bound confirmation,BT2024209,,,,,,,
-FR-007,Partial insert returns partial status without retry,BT2024209,,,,,,,
-FR-008,Typed errors with next action and request ID,BT2024192,,,,,,,
-FR-009,Five feature groups as MCP tools + capability/quota resources,BT2024192,,,,,,,
-NFR-001,200 candidates ranked <= 2 s p95,BT2024072,,,,,,,
-NFR-002,Reject absent/mismatched/expired/replayed confirmation,BT2024209,,,,,,,
-NFR-003,OAuth credentials in OS credential store,BT2024001,,,,,,,
-NFR-004,Minimum scopes; fail closed,BT2024001,,,,,,,
-NFR-005,Bounded schema validation before provider access,BT2024192,,,,,,,
-NFR-006,Metadata is untrusted and cannot grant confirmation,BT2024209,,,,,,,
-NFR-007,No real tokens or user data in fixtures/logs,BT2024192,,,,,,,
-NFR-008,10 s timeout and <= 2 read retries; writes not retried,BT2024001,,,,,,,
-NFR-009,One next action; no raw credential-bearing responses,BT2024192,,,,,,,
-NFR-010,Reserve worst-case quota before first call,BT2024192,,,,,,,
-NFR-011,Replaceable provider with shared contract tests,BT2024192,,,,,,,
-NFR-012,Offline suite passes on Linux CI and one team OS,BT2024192,,,,,,,
-NFR-013,Results readable as text,BT2024192,,,,,,,
-DATA-001,Cache <= 24 h; delete local snapshots on disconnect,BT2024001,,,,,,,
-DATA-002,UTC; event vs publication timestamps separate,BT2024001,,,,,,,
-DATA-003,Restore repo + fixture demo on a clean machine in 30 min,BT2024001,,,,,,,
-SK-001,brain-ingest,BT2024072,,,,,,,
-SK-002,brain-refine,BT2024001,,,,,,,
-SK-003,brain-query,BT2024209,,,,,,,
-SK-004,local-check,BT2024192,,,,,,,
-SK-005,video-to-playlist,BT2024209,,,,,,,
-SK-006,Every skill cites a distilled note,BT2024072,,,,,,,
-TQ-005,PR CI: build/lint/tests/secret scan/skill+brain checks,BT2024192,,,,,,,
-TQ-008,Scheduled live tests with fixed budget,BT2024001,,,,,,,
+FR-001,Similar videos ranked with score and explanation,BT2024072,,#28,src/ytmcp/services/similarity.py,tests/unit/test_similarity.py; tests/system/test_system_similarity.py,video-to-playlist,tf-idf-cosine-similarity,ADR-0002
+FR-002,Similar channels ranked with score and explanation,BT2024072,,#28,src/ytmcp/services/similarity.py,tests/unit/test_similarity.py; tests/system/test_system_similarity.py,,youtube-search-no-related-endpoint,ADR-0002
+FR-003,Recommendations from likes/subscriptions/playlists with contributing signals,BT2024001,,#29,src/ytmcp/services/recommend.py,tests/unit/test_recommend.py; tests/system/test_system_account.py,,youtube-user-signals,ADR-0006
+FR-004,Engagement analysis with denominators and period comparison,BT2024001,,#29,src/ytmcp/services/analytics.py,tests/unit/test_analytics.py; tests/system/test_system_account.py,,youtube-user-signals,ADR-0006
+FR-005,Playlist proposal satisfying budget/length/language/topic,BT2024209,,#26; #30,src/ytmcp/services/playlist_rules.py; src/ytmcp/services/playlist.py,tests/unit/test_playlist_rules.py; tests/integration/test_playlist_flow.py; tests/system/test_system_playlist.py,video-to-playlist,greedy-playlist-filling,ADR-0003
+FR-006,Private playlist only after digest-bound confirmation,BT2024209,,#30,src/ytmcp/services/playlist.py,tests/security/test_confirmation_security.py; tests/system/test_system_playlist.py,video-to-playlist,human-confirmation-pattern,ADR-0003
+FR-007,Partial insert returns partial status without retry,BT2024209,,#30,src/ytmcp/services/playlist.py,tests/integration/test_playlist_flow.py::test_partial_insert_failure_returns_partial_and_does_not_retry,video-to-playlist,human-confirmation-pattern,ADR-0003
+FR-008,Typed errors with next action and request ID,BT2024192,,#12; #23,src/ytmcp/errors.py; src/ytmcp/tooling.py,tests/unit/test_errors_and_tooling.py; tests/system/test_system_core.py,,provider-port-pattern,ADR-0001
+FR-009,Five feature groups as MCP tools + capability/quota resources,BT2024192,,#26; #28; #29; #30,src/ytmcp/server.py,tests/system/test_system_core.py,local-check,mcp-protocol-basics,ADR-0005
+NFR-001,200 candidates ranked <= 2 s p95,BT2024072,,#28,src/ytmcp/services/similarity.py,tests/perf/test_ranking_perf.py,,tf-idf-cosine-similarity,ADR-0002
+NFR-002,Reject absent/mismatched/expired/replayed confirmation,BT2024209,,#30,src/ytmcp/services/playlist.py,tests/security/test_confirmation_security.py,video-to-playlist,human-confirmation-pattern,ADR-0003
+NFR-003,OAuth credentials in OS credential store,BT2024001,,#25,src/ytmcp/auth.py,tests/security/test_oauth_and_secrets.py,,youtube-oauth-testing-mode,ADR-0006
+NFR-004,Minimum scopes; fail closed,BT2024001,,#25; #29,src/ytmcp/auth.py; src/ytmcp/providers/youtube_api.py,tests/security/test_oauth_and_secrets.py; tests/integration/test_live_provider.py::test_not_logged_in_fails_closed_with_auth_required,,youtube-oauth-testing-mode,ADR-0006
+NFR-005,Bounded schema validation before provider access,BT2024192,,#13; #26,src/ytmcp/validation.py; src/ytmcp/tools/,tests/unit/test_validation.py; tests/system/test_system_core.py::test_schema_bounds_reject_out_of_range_k,,mcp-protocol-basics,ADR-0005
+NFR-006,Metadata is untrusted and cannot grant confirmation,BT2024209,,#23; #30,src/ytmcp/models.py; src/ytmcp/services/playlist.py,tests/security/test_confirmation_security.py::test_injected_code_in_video_metadata_cannot_confirm,video-to-playlist,prompt-injection-tool-results,ADR-0003
+NFR-007,No real tokens or user data in fixtures/logs,BT2024192,,#14; #23,src/ytmcp/data/,CI secret scan (gitleaks); review,,provider-port-pattern,ADR-0001
+NFR-008,10 s timeout and <= 2 read retries; writes not retried,BT2024001,,#29,src/ytmcp/providers/youtube_api.py,tests/integration/test_live_provider.py::test_reads_retry_twice_writes_never_retry,,youtube-quota-costs,ADR-0004
+NFR-009,One next action; no raw credential-bearing responses,BT2024192,,#12; #23; #29,src/ytmcp/errors.py,tests/unit/test_errors_and_tooling.py; tests/integration/test_live_provider.py::test_error_messages_never_contain_raw_response_body,,provider-port-pattern,ADR-0001
+NFR-010,Reserve worst-case quota before first call,BT2024192,,#23; #28,src/ytmcp/quota.py,tests/unit/test_quota.py; tests/system/test_system_similarity.py::test_quota_too_small_rejects_before_any_call,,youtube-quota-costs,ADR-0004
+NFR-011,Replaceable provider with shared contract tests,BT2024192,,#23; #29,src/ytmcp/providers/,tests/contract.py; tests/integration/test_fixture_contract.py; tests/integration/test_live_provider.py,,provider-port-pattern,ADR-0001
+NFR-012,Offline suite passes on Linux CI and one team OS,BT2024192,,#1; #27,.github/workflows/ci.yml,CI run + local_check on Windows,local-check,provider-port-pattern,ADR-0004
+NFR-013,Results readable as text,BT2024192,,#23; #26,src/ytmcp/tooling.py,tests/system/ (parses text content),,mcp-protocol-basics,ADR-0005
+DATA-001,Cache <= 24 h; delete local snapshots on disconnect,BT2024001,,#25; #29,src/ytmcp/providers/youtube_api.py; src/ytmcp/auth.py,tests/integration/test_live_provider.py::test_metadata_cache_expires_after_24_hours,,youtube-oauth-testing-mode,ADR-0006
+DATA-002,UTC; event vs publication timestamps separate,BT2024001,,#23; #29,src/ytmcp/models.py; src/ytmcp/services/analytics.py,tests/unit/test_analytics.py,,youtube-user-signals,ADR-0006
+DATA-003,Restore repo + fixture demo on a clean machine in 30 min,BT2024001,,,docs/user-guide.md,manual timed run (record in test-plan),local-check,provider-port-pattern,ADR-0001
+SK-001,brain-ingest,BT2024072,,#5,.claude/skills/brain-ingest/SKILL.md,docs/testing/skill-evals.md,brain-ingest,para-second-brain-method,
+SK-002,brain-refine,BT2024001,,#25,.claude/skills/brain-refine/SKILL.md,docs/testing/skill-evals.md,brain-refine,para-second-brain-method,
+SK-003,brain-query,BT2024209,,#26,.claude/skills/brain-query/SKILL.md,docs/testing/skill-evals.md,brain-query,para-second-brain-method,
+SK-004,local-check,BT2024192,,#27,.claude/skills/local-check/SKILL.md; scripts/local_check.py,docs/testing/skill-evals.md,local-check,mcp-protocol-basics,
+SK-005,video-to-playlist,BT2024209,,#30,.claude/skills/video-to-playlist/SKILL.md,tests/system/test_system_playlist.py::test_video_to_playlist_skill_flow_via_mcp; docs/testing/skill-evals.md,video-to-playlist,human-confirmation-pattern,
+SK-006,Every skill cites a distilled note,BT2024072,,#24,scripts/check_skills.py,CI skills-and-brain job,,agent-skills-format,
+TQ-005,PR CI: build/lint/tests/secret scan/skill+brain checks,BT2024192,,#1; #14; #24,.github/workflows/ci.yml,GitHub Actions,,provider-port-pattern,ADR-0004
+TQ-008,Scheduled live tests with fixed budget,BT2024001,,,.github/workflows/live-api.yml,tests/live/test_live_smoke.py,,youtube-quota-costs,ADR-0004

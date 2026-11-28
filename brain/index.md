@@ -1,6 +1,7 @@
 # Brain index
 
 ## Projects (active, with deadlines)
+- [[ai-session-2026-11-29-similarity]] – AI session for the similarity service, MCP tools, and performance tests (BT2024072)
 - [[implementation-notes]] – fixture data and test corrections (BT2024209)
 - [[youtube-mcp-project]] – project hub: goals, stages, owners, links to everything else.
 

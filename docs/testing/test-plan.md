@@ -49,3 +49,7 @@ YTMCP_LIVE=1 YTMCP_PROVIDER=live pytest -m live tests/live   # live (needs login
 | 2026-11-28 | `<latest main PR>` | GitHub Actions ubuntu, Python 3.12 | 196 passed, 3 deselected (live) | All 3 CI jobs green (`build-and-test`, `secret-scan`, `skills-and-brain`) |
 
 NFR-001 recorded machine: 13th Gen Intel Core i5-1335U, 15 GiB RAM, 30-run benchmark completed in 0.71s total (p95 well under the 2000 ms target).
+
+### Fresh setup measurement (DATA-003)
+
+2026-11-29, macOS, Python 3.12. Fresh local clone and empty virtual environment. Installation stopped after 11.7 seconds because pip could not obtain setuptools. Server startup and first fetch were not reached. The 30-minute target remains unverified.

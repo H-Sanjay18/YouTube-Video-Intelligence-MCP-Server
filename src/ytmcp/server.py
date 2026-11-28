@@ -28,6 +28,7 @@ from ytmcp.providers.fixture import FixtureProvider
 from ytmcp.quota import QuotaLedger
 from ytmcp.tooling import AppContext, run_tool
 from ytmcp.tools.account_tools import register_account_tools
+from ytmcp.tools.playlist_tools import register_playlist_tools
 from ytmcp.tools.similarity_tools import register_similarity_tools
 from ytmcp.validation import parse_video_id
 
@@ -107,6 +108,7 @@ def build_server(provider: YouTubeProvider | None = None,
     register_core(mcp, ctx)
     register_similarity_tools(mcp, ctx)
     register_account_tools(mcp, ctx)
+    register_playlist_tools(mcp, ctx)
     return mcp
 
 

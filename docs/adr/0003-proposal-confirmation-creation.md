@@ -1,7 +1,7 @@
 # ADR-0003: Separate playlist proposal from creation, bound by digest and one-time code
 
-- **Status:** Proposed
-- **Date:** 2026-11-25
+- **Status:** Accepted
+- **Date:** 2026-11-28
 - **Author:** BT2024209 · **Planned reviewer:** BT2024072
 - **Requirements:** FR-005, FR-006, FR-007, NFR-002, NFR-006, TQ-009
 - **Brain notes:** [[human-confirmation-pattern]], [[prompt-injection-tool-results]], [[greedy-playlist-filling]]

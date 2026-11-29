@@ -5,6 +5,15 @@ versions follow [SemVer](https://semver.org). Each release has a matching git ta
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-11-29 (Stage 4: Review)
+
+### Added
+- Live demo script and final skill evaluation results.
+- Completed traceability matrix with issue and PR numbers.
+
+### Fixed
+- Defects logged in `docs/testing/defect-log.md`, each with a regression test.
+
 ## [0.2.0] - 2026-11-28 (Stage 3: Testing and CI)
 
 ### Added

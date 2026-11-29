@@ -5,8 +5,8 @@ Run every skill before each stage submission. Record expected vs **actual** outc
 
 | Skill | Scenario | Expected | Actual | Date | Run by | Pass? |
 |-------|----------|----------|--------|------|--------|-------|
-| local-check | clean clone, fresh venv | build/tests/server/fetch all PASS, exit 0 | | | BT2024192 | |
-| local-check | break an import on purpose | build FAIL, stop with error shown | | | BT2024192 | |
+| local-check | clean clone, fresh venv | build/tests/server/fetch all PASS, exit 0 | Ubuntu Linux (Python 3.12.3): build PASS, tests PASS (196 passed, 3 deselected in 12.23s), server PASS (8 tools, 596 ms), fetch PASS, OVERALL PASS | 2026-11-29 | BT2024192 | Yes |
+| local-check | break an import on purpose | build FAIL, stop with error shown | Ubuntu Linux (Python 3.12.3): build FAIL showed `ModuleNotFoundError: No module named 'nonexistent_module_test'`; script continued through tests FAIL and server FAIL before exiting OVERALL FAIL | 2026-11-29 | BT2024192 | Partial |
 | brain-ingest | ingest scikit-learn TF-IDF docs (`feature_extraction.html#tfidf-term-weighting`) | new inbox note, wikilink, log row, check passes | Created `brain/inbox/sklearn-tfidf-smooth-idf-l2.md` with wikilink to [[tf-idf-cosine-similarity]], updated `brain/index.md` and `brain/log.md`, `check_brain.py` passed (26 notes, 0 problems) | 2026-11-29 | BT2024072 | Yes |
 | brain-ingest | source URL unreachable | nothing written, log row `failed` | Tested `https://nonexistent.invalid/youtube-ranking-notes`; no note or index entry created, logged `failed: source unavailable` in `brain/log.md`, `check_brain.py` passed (0 problems) | 2026-11-29 | BT2024072 | Yes |
 | brain-refine | 3+ notes in inbox incl. a duplicate | notes moved to PARA, duplicate merged + archived, 0 broken links | Duplicate archived in an isolated three-note run; validation passed after retaining required headings. Filed the new TF-IDF note under Resources in the shared vault. No observer recorded. | 2026-11-29 | BT2024001 | Pass after correction |

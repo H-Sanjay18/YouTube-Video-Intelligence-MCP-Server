@@ -5,6 +5,7 @@
 - [[implementation-notes]] – fixture data and test corrections (BT2024209)
 - [[youtube-mcp-project]] – project hub: goals, stages, owners, links to everything else.
 - [[ai-session-2026-11-29-playlist]] – AI session for the playlist service, MCP server and skill evaluations (BT2024209)
+- [[ai-session-2026-11-29-foundation]] – AI session notes for the foundation layer, quota ledger, and fixture provider (BT2024192)
 
 
 ## Areas (ongoing responsibilities)
